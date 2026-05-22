@@ -1,0 +1,5 @@
+Ruta /: Muestra el mensaje "Servidor activo". Confirma que el servidor está funcionando.
+
+Ruta /saludo: Muestra "Hola comunidad". Es una ruta fija con saludo general.
+
+Ruta /mensaje/Jirson: Muestra "Hola Edison". Toma el parámetro de la URL y personaliza el saludo.
